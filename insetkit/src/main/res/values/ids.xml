@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="insetkit_initial_state" type="id" />
+    <item name="insetkit_applier" type="id" />
+    <item name="insetkit_debug_overlay" type="id" />
+</resources>
