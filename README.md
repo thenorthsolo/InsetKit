@@ -1,5 +1,8 @@
 # InsetKit
 
+[![CI](https://github.com/thenorthsolo/InsetKit/actions/workflows/ci.yml/badge.svg)](https://github.com/thenorthsolo/InsetKit/actions/workflows/ci.yml)
+[![JitPack](https://jitpack.io/v/thenorthsolo/InsetKit.svg)](https://jitpack.io/#thenorthsolo/InsetKit)
+
 Edge-to-edge window insets for Android **View** apps, in one line per view.
 
 Apps that target Android 15 or higher are drawn edge-to-edge: behind the status bar, the navigation bar and the
@@ -55,7 +58,7 @@ and the dependency:
 ```kotlin
 // build.gradle.kts
 dependencies {
-    implementation("com.github.thenorthsolo:InsetKit:0.1.0")
+    implementation("com.github.thenorthsolo:InsetKit:v0.1.0")
 }
 ```
 
