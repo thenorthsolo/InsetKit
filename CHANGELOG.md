@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-14)
 
 - `View.applyInsets { }` and `InsetKit.applyInsets(view, config)` apply window insets as padding or margins, on top
   of the view's own padding and margins.
